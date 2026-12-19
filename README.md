@@ -80,13 +80,27 @@ Synapse completely.
 - **Built-in Keyboard**: profile-scoped shortcuts and optional Keyboard HyperShift (`CapsLock` / `Right Alt`) out of the box on every PC.
 - **Any other mouse or macro pad**: add it as a custom device via Windows Raw Input.
 
-![Sidearm main view](assets/main-view-en.png)
+![Sidearm main view: 3D mouse map and 4 layers](assets/main-view-en.png)
+
+### Visual tour
+
+| Interactive Keyboard & HyperShift | Composable Snippet Library |
+|---|---|
+| ![Built-in Keyboard visual map](assets/keyboard-en.png) | ![Snippet library with live chips](assets/snippets-en.png) |
+
+| Radial Orbit Cursor Menu | Popup Menu with Submenus & Search |
+|---|---|
+| ![Orbit radial cursor menu](assets/orbit-menu-en.png) | ![Quick menu popup with submenus](assets/quick-menu-en.png) |
+
+| Sensor, Smart Polling 8000 Hz & RGB | 5 Onboard Hardware Memory Banks |
+|---|---|
+| ![Sensor, DPI stages and Chroma RGB](assets/sensor-en.png) | ![Onboard memory bank slots](assets/memory-en.png) |
 
 ## Installation
 
-1. Download `Sidearm-Portable-vX.Y.Z.zip` from [Releases](https://github.com/danscMax/Sidearm/releases/latest).
-2. Unpack it anywhere and run `Sidearm.exe`.
-3. On first start the onboarding writes the button layout into your Naga.
+- **Installer (recommended):** download `Sidearm-Setup-vX.Y.Z.exe` from [Releases](https://github.com/danscMax/Sidearm/releases/latest) and run it (digitally signed, 1-click per-user install, no admin rights required).
+- **Portable:** download `Sidearm-Portable-vX.Y.Z.zip`, unpack anywhere, and run `Sidearm.exe` (settings stay in `data/` next to it).
+- On first start the onboarding sets up your mouse or keyboard in seconds.
 
 Razer Synapse is **not** required. If it is installed, quit it and turn off its
 autostart: while it runs it rewrites the mouse.
@@ -144,13 +158,27 @@ autostart: while it runs it rewrites the mouse.
 - **Встроенная клавиатура**: профильные хоткеи, одиночные клавиши и клавишный HyperShift (`CapsLock` / правый `Alt`) из коробки.
 - **Любая другая мышь или макропад**: добавляются через живой радар Raw Input.
 
-![Sidearm главный вид](assets/main-view-ru.png)
+![Sidearm главный вид: 3D-схема мыши и 4 слоя](assets/main-view-ru.png)
+
+### Интерфейс в деле
+
+| Интерактивная клавиатура и HyperShift | Библиотека фраз с умными чипами |
+|---|---|
+| ![Карта встроенной клавиатуры](assets/keyboard-ru.png) | ![Библиотека фраз с чипами](assets/snippets-ru.png) |
+
+| Радиальное меню «Орбита» у курсора | Всплывающее меню с подменю и поиском |
+|---|---|
+| ![Меню Орбита у курсора](assets/orbit-menu-ru.png) | ![Всплывающее меню с подменю](assets/quick-menu-ru.png) |
+
+| Сенсор, Smart Polling 8000 Гц и RGB | Встроенная память и 5 банков мыши |
+|---|---|
+| ![Сенсор, ступени DPI и RGB](assets/sensor-ru.png) | ![Слоты встроенной памяти](assets/memory-ru.png) |
 
 ### Установка
 
-1. Скачайте `Sidearm-Portable-vX.Y.Z.zip` из [Releases](https://github.com/danscMax/Sidearm/releases/latest).
-2. Распакуйте в любую папку и запустите `Sidearm.exe`.
-3. При первом запуске мастер запишет раскладку кнопок в Naga.
+- **Установщик (рекомендуется):** скачайте `Sidearm-Setup-vX.Y.Z.exe` из [Releases](https://github.com/danscMax/Sidearm/releases/latest) и запустите (цифровая подпись, установка в 1 клик без прав администратора).
+- **Портативная версия:** скачайте `Sidearm-Portable-vX.Y.Z.zip`, распакуйте в любую папку и запустите `Sidearm.exe` (настройки хранятся в папке `data/` рядом).
+- При первом запуске мастер настроит мышь или клавиатуру за пару кликов.
 
 Razer Synapse **не нужен**. Если он установлен, закройте его и отключите автозапуск: пока он работает, он перезаписывает мышь.
 
